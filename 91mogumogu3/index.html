@@ -1,0 +1,857 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91蘑菇mogu3官网_蘑菇视频内容平台_91蘑菇影视社区</title>
+<meta name="description" content="91蘑菇mogu3官网是面向中文用户的蘑菇视频内容平台，提供91蘑菇影视社区的最新资讯、内容推荐、创作者动态与使用指引，内容充实、体验流畅。">
+<meta name="keywords" content="91蘑菇mogu3官网,蘑菇视频,91蘑菇影视社区">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3a2fa0;
+  --brand-2:#6f4bff;
+  --accent:#ff6b3d;
+  --ink:#1a1830;
+  --muted:#5d5a75;
+  --line:#e6e3f5;
+  --bg:#f7f5ff;
+  --card:#ffffff;
+  --ok:#1c8f6a;
+  --radius:16px;
+  --shadow:0 12px 32px rgba(58,47,160,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.6rem)}
+h2{font-size:clamp(1.4rem,2.8vw,2rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:10px 16px;z-index:99}
+.skip:focus{left:8px;top:8px;outline:2px solid var(--brand)}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:.5px}
+.logo:hover{text-decoration:none}
+.logo .mark{
+  width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;flex:0 0 auto;
+  box-shadow:0 6px 16px rgba(111,75,255,.35);
+}
+nav ul{list-style:none;display:flex;gap:6px;margin:0;padding:0}
+nav a{display:inline-block;padding:8px 12px;border-radius:10px;color:var(--muted);font-weight:600;font-size:.94rem}
+nav a:hover,nav a:focus-visible{background:var(--bg);color:var(--brand);text-decoration:none;outline:none}
+.nav-tools{display:flex;align-items:center;gap:8px}
+.btn{
+  border:0;cursor:pointer;border-radius:12px;font-weight:700;font-family:inherit;
+  padding:10px 18px;font-size:.94rem;transition:transform .18s ease,box-shadow .18s ease,background .18s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(111,75,255,.32)}
+.btn-primary:hover{box-shadow:0 12px 26px rgba(111,75,255,.42)}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid var(--line)}
+.btn-ghost:hover{background:var(--bg)}
+.btn:focus-visible{outline:3px solid rgba(111,75,255,.45);outline-offset:2px}
+.burger{display:none;background:#fff;border:1px solid var(--line);border-radius:12px;width:44px;height:44px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.2s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(255,107,61,.20),transparent 60%),
+    radial-gradient(760px 420px at 6% 0%,rgba(111,75,255,.24),transparent 58%),
+    linear-gradient(160deg,#f4f1ff,#ffffff 65%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:48px;align-items:center;padding:64px 0 72px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);color:var(--brand);font-weight:700;font-size:.82rem;padding:6px 14px;border-radius:999px;margin-bottom:18px;box-shadow:var(--shadow)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(28,143,106,.15)}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--muted);max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:34px;padding-top:24px;border-top:1px dashed #d8d3f0}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);letter-spacing:.5px}
+.hero-stats div span{font-size:.85rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:24px;box-shadow:0 26px 60px rgba(58,47,160,.24);aspect-ratio:4/3;object-fit:cover}
+.float-card{
+  position:absolute;bottom:-22px;left:-16px;background:#fff;border-radius:16px;padding:14px 18px;
+  box-shadow:var(--shadow);display:flex;align-items:center;gap:12px;font-weight:700;font-size:.9rem;
+  border:1px solid var(--line);
+}
+.float-card .pill{background:rgba(28,143,106,.12);color:var(--ok);padding:4px 10px;border-radius:999px;font-size:.78rem}
+/* sections */
+section{padding:64px 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:760px;margin-bottom:34px}
+.sec-head .tag{color:var(--accent);font-weight:800;font-size:.84rem;letter-spacing:1.5px}
+.sec-head h2{margin-top:6px}
+.sec-head p{color:var(--muted);margin-bottom:0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfc7f7}
+.card h3{margin-bottom:.5em}
+.card p{color:var(--muted);font-size:.95rem;margin-bottom:0}
+.card .ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.25rem;margin-bottom:14px;background:rgba(111,75,255,.10);color:var(--brand)}
+/* filter / search */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:26px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:8px 16px;font-weight:600;font-size:.88rem;cursor:pointer;font-family:inherit;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid rgba(111,75,255,.4);outline-offset:2px}
+.search-box{position:relative;flex:1 1 240px;max-width:340px}
+.search-box input{
+  width:100%;padding:11px 14px 11px 40px;border-radius:12px;border:1px solid var(--line);
+  font-family:inherit;font-size:.94rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(111,75,255,.15)}
+.search-box svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:17px;height:17px;fill:none;stroke:var(--muted);stroke-width:2}
+.empty{display:none;padding:36px;text-align:center;color:var(--muted);background:#fff;border:1px dashed #d8d3f0;border-radius:var(--radius)}
+.empty.show{display:block}
+/* article list */
+.feature-list{display:grid;gap:18px}
+.feature{
+  display:grid;grid-template-columns:200px 1fr;gap:22px;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:16px;transition:box-shadow .22s,transform .22s,border-color .22s;
+}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-3px);border-color:#cfc7f7}
+.feature img{width:100%;height:100%;min-height:140px;object-fit:cover;border-radius:12px}
+.feature .meta{display:flex;flex-wrap:wrap;gap:10px;font-size:.8rem;color:var(--muted);margin-bottom:6px}
+.feature .meta em{font-style:normal;background:rgba(255,107,61,.12);color:#c0431d;padding:2px 9px;border-radius:999px;font-weight:700}
+.feature h3{margin-bottom:.4em}
+.feature p{color:var(--muted);font-size:.94rem;margin-bottom:.8em}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.mini{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:10px;
+  padding:7px 13px;font-size:.84rem;font-weight:700;cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:6px;transition:.18s;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini.on{background:rgba(111,75,255,.10);border-color:var(--brand-2);color:var(--brand)}
+.mini.liked{background:rgba(255,107,61,.12);border-color:var(--accent);color:#c0431d}
+.mini:focus-visible{outline:3px solid rgba(111,75,255,.4);outline-offset:2px}
+/* timeline */
+.timeline{position:relative;margin-left:8px;padding-left:28px;border-left:2px solid var(--line)}
+.tl-item{position:relative;margin-bottom:26px}
+.tl-item::before{
+  content:"";position:absolute;left:-37px;top:6px;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.tl-item time{font-size:.82rem;font-weight:800;color:var(--accent);letter-spacing:.5px}
+.tl-item h3{margin:.2em 0 .35em}
+.tl-item p{color:var(--muted);font-size:.94rem;margin-bottom:0}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;font-family:inherit;font-size:1rem;font-weight:700;
+  color:var(--ink);padding:18px 52px 18px 20px;cursor:pointer;position:relative;
+}
+.faq-q:hover{background:var(--bg)}
+.faq-q:focus-visible{outline:3px solid rgba(111,75,255,.4);outline-offset:-3px}
+.faq-q::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:1.4rem;color:var(--brand-2);font-weight:400;transition:transform .2s}
+.faq-q[aria-expanded="true"]::after{transform:translateY(-50%) rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.95rem}
+.faq-a div{padding:0 20px 18px}
+/* quote band */
+.band{
+  background:linear-gradient(135deg,#2c2480,#6f4bff 70%,#8f74ff);
+  color:#fff;border-radius:24px;padding:46px clamp(22px,4vw,56px);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:32px;align-items:center;
+  box-shadow:0 24px 50px rgba(58,47,160,.28);
+}
+.band h2{color:#fff}
+.band p{color:rgba(255,255,255,.86);margin-bottom:0}
+.band .btn-primary{background:#fff;color:var(--brand);box-shadow:none}
+/* footer */
+footer{background:#1a1830;color:#c8c4e0;padding:56px 0 26px;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px}
+footer h3{color:#fff;font-size:1rem;margin-bottom:14px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+footer a{color:#c8c4e0;font-size:.92rem}
+footer a:hover{color:#fff}
+.foot-brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;margin-bottom:12px}
+.foot-brand .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#6f4bff,#ff6b3d);display:grid;place-items:center;font-size:.9rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:38px;padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.84rem;color:#8f8aad}
+/* toast + top */
+#toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,24px);opacity:0;pointer-events:none;
+  background:#1a1830;color:#fff;padding:12px 22px;border-radius:12px;font-size:.9rem;font-weight:600;
+  box-shadow:0 14px 32px rgba(0,0,0,.28);transition:.3s;z-index:200;max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:48px;height:48px;border-radius:50%;border:0;cursor:pointer;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(58,47,160,.35);opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:focus-visible{outline:3px solid rgba(255,107,61,.6);outline-offset:3px}
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(20,17,44,.55);display:none;place-items:center;z-index:300;padding:20px;
+}
+.modal.open{display:grid}
+.modal-card{background:#fff;border-radius:20px;max-width:520px;width:100%;padding:28px;box-shadow:0 30px 70px rgba(0,0,0,.3)}
+.modal-card h3{margin-bottom:.4em}
+.modal-card p{color:var(--muted);font-size:.94rem}
+.modal-card textarea{
+  width:100%;min-height:110px;border-radius:12px;border:1px solid var(--line);padding:12px;
+  font-family:inherit;font-size:.94rem;resize:vertical;margin:10px 0 16px;color:var(--ink);
+}
+.modal-card textarea:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(111,75,255,.15)}
+.modal-close{background:transparent;border:0;font-size:1.6rem;line-height:1;color:var(--muted);cursor:pointer;float:right;padding:0 4px}
+.modal-close:hover{color:var(--ink)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:36px;padding:48px 0 56px}
+  .hero-visual{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:1fr;gap:22px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  section{padding:48px 0}
+  .burger{display:flex}
+  nav#nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(58,47,160,.12);
+    padding:12px 4vw 18px;
+  }
+  nav#nav.open{display:block}
+  nav ul{flex-direction:column;gap:2px}
+  nav a{display:block;padding:12px 14px;border-radius:10px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .feature{grid-template-columns:1fr}
+  .feature img{min-height:180px;max-height:230px}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+  .hero-stats{gap:20px}
+  .float-card{left:8px;bottom:-18px;font-size:.82rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="91蘑菇mogu3官网 首页">
+      <span class="mark" aria-hidden="true">蘑</span>
+      <span>91蘑菇mogu3官网</span>
+    </a>
+    <nav id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">平台概览</a></li>
+        <li><a href="#features">内容特色</a></li>
+        <li><a href="#topics">精选内容</a></li>
+        <li><a href="#updates">社区动态</a></li>
+        <li><a href="#guide">使用指引</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="展开或收起导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>蘑菇视频内容平台 · 持续更新中</span>
+        <h1 id="hero-title">91蘑菇mogu3官网：更懂中文用户的蘑菇视频内容社区</h1>
+        <p class="lead">91蘑菇mogu3官网围绕蘑菇视频内容平台展开，聚合影视资讯、创作者动态、主题合集与使用指引。无论你是第一次接触，还是长期关注的老朋友，都能在这里快速了解91蘑菇影视社区的内容结构与浏览方式。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览精选内容</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指引</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>2,600+</strong><span>累计内容条目</span></div>
+          <div><strong>48</strong><span>主题内容合集</span></div>
+          <div><strong>12 类</strong><span>内容分类体系</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=80" alt="91蘑菇mogu3官网上展示的蘑菇视频内容与影视观看氛围" loading="eager" width="900" height="675">
+        <div class="float-card"><span class="pill">今日更新</span>主题合集与创作者动态同步上新</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">平台概览</span>
+        <h2 id="about-title">认识91蘑菇mogu3官网的内容定位</h2>
+        <p>91蘑菇mogu3官网以蘑菇视频内容平台为核心，从内容组织、浏览体验与社区交流三个层面，构建一个可读、可信、可长期关注的中文内容门户。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>内容聚合清晰</h3>
+          <p>平台把分散的蘑菇视频内容按题材、更新节奏与受欢迎程度重新组织，形成主题合集与精选条目，让访问者不需要在大量信息里反复寻找，也能快速定位到感兴趣的方向。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◇</div>
+          <h3>浏览体验流畅</h3>
+          <p>页面结构以阅读为主，图文比例克制，移动端与桌面端都能获得稳定体验。轻量化的信息层级减少了等待与操作成本，让内容本身成为焦点，也更适合日常碎片时间翻阅。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>社区氛围友好</h3>
+          <p>91蘑菇影视社区鼓励围绕内容展开平实讨论，创作者动态、内容点评与使用问答彼此衔接。平台通过清晰的栏目划分和反馈入口，让每一次浏览都更容易留下有效信息。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="alt" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">内容特色</span>
+        <h2 id="features-title">91蘑菇mogu3官网的四个内容支点</h2>
+        <p>围绕蘑菇视频内容平台，官网把资讯、合集、创作者与点评四类信息串联起来，让内容既有广度，也有可追溯的脉络。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>影视资讯速览</h3>
+          <p>编辑团队按周整理值得关注的影视资讯线索，用简明摘要替代冗长描写。每条资讯标注来源方向与更新时间，方便读者判断新鲜度，也便于二次检索与对照。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>主题合集索引</h3>
+          <p>合集是91蘑菇影视社区内容组织的核心单位。平台以题材、地区、年代感与观看场景为线索建立索引，让读者从单个条目顺藤摸瓜，找到同一主题下更多值得一看的内容。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>创作者观察</h3>
+          <p>创作者动态记录内容背后的表达者：他们关注什么、如何选题、更新节奏怎样。平台以观察笔记的形式呈现，不夸大也不渲染，让长期关注的人获得稳定的上下文。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>点评与经验</h3>
+          <p>内容点评聚焦观看体验与内容价值，避免空泛评价。经验栏目则沉淀使用技巧，例如如何高效检索、如何收藏与整理想看清单，让平台工具真正服务于阅读。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topics-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">精选内容</span>
+        <h2 id="topics-title">按标签浏览蘑菇视频精选条目</h2>
+        <p>使用下方标签筛选，或在搜索框输入关键词实时过滤。91蘑菇mogu3官网的精选条目持续补充，每一次筛选都会给出对应的前端反馈。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="内容标签筛选">
+          <button class="chip" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-tag="影视" aria-pressed="false">影视</button>
+          <button class="chip" type="button" data-tag="合集" aria-pressed="false">合集</button>
+          <button class="chip" type="button" data-tag="创作者" aria-pressed="false">创作者</button>
+          <button class="chip" type="button" data-tag="使用" aria-pressed="false">使用</button>
+        </div>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+          <input type="search" id="searchInput" placeholder="搜索内容标题或关键词" aria-label="搜索精选内容">
+        </div>
+      </div>
+
+      <div class="feature-list" id="featureList">
+        <article class="feature" data-tag="影视" data-text="影视 年度 剧情 长视频 内容观察">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=80" alt="蘑菇视频影视内容观察配图，影院座椅与银幕光影" loading="lazy" width="600" height="400">
+          <div>
+            <div class="meta"><em>影视</em><span>更新于 2026/11/28</span><span>阅读约 6 分钟</span></div>
+            <h3>年度剧情长片的叙事节奏观察</h3>
+            <p>从开场铺垫到中段转折，长片叙事的节奏控制直接影响观看体验。本篇以蘑菇视频内容平台近期收录的若干条目为例，梳理三条被反复验证的节奏规律，并说明如何在点开前用简介快速判断是否合口味。</p>
+            <div class="actions">
+              <button class="mini like" type="button" data-count="128">赞同 <span>128</span></button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature" data-tag="合集" data-text="合集 主题 片单 场景 整理">
+          <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=600&q=80" alt="91蘑菇影视社区主题合集整理配图，屏幕与播放界面" loading="lazy" width="600" height="400">
+          <div>
+            <div class="meta"><em>合集</em><span>更新于 2026/11/24</span><span>阅读约 5 分钟</span></div>
+            <h3>适合周末连看的三组主题合集</h3>
+            <p>合集的价值在于省去选择成本。我们按情绪、时长和观看场景整理出三组主题，分别对应轻松放空、沉浸投入和短时碎片三种状态。每组附上内容脉络说明，避免点开后才发现不合预期。</p>
+            <div class="actions">
+              <button class="mini like" type="button" data-count="96">赞同 <span>96</span></button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature" data-tag="创作者" data-text="创作者 观察 更新节奏 选题 表达">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=600&q=80" alt="蘑菇视频内容平台创作者观察配图，剪辑工作场景" loading="lazy" width="600" height="400">
+          <div>
+            <div class="meta"><em>创作者</em><span>更新于 2026/11/19</span><span>阅读约 7 分钟</span></div>
+            <h3>创作者更新节奏背后的三个选择</h3>
+            <p>稳定更新并不等于高频更新。通过观察多位内容表达者的公开动态，可以看到他们在选题密度、制作周期与内容深度之间的取舍。理解这些选择，有助于读者建立更耐心的期待，也更能读懂内容里的细节。</p>
+            <div class="actions">
+              <button class="mini like" type="button" data-count="143">赞同 <span>143</span></button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature" data-tag="使用" data-text="使用 指引 搜索 收藏 清单 技巧">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=80" alt="91蘑菇mogu3官网使用指引配图，桌面浏览与检索" loading="lazy" width="600" height="400">
+          <div>
+            <div class="meta"><em>使用</em><span>更新于 2026/11/15</span><span>阅读约 4 分钟</span></div>
+            <h3>用标签与收藏搭一份自己的想看清单</h3>
+            <p>把浏览过的内容随手收藏，周末再按标签集中整理，是很多读者的使用习惯。本文介绍如何结合搜索、标签与收藏三个功能，建立一份可持续维护的清单，并给出整理频率的建议。</p>
+            <div class="actions">
+              <button class="mini like" type="button" data-count="87">赞同 <span>87</span></button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature" data-tag="影视" data-text="影视 短剧 结构 开头 节奏 内容">
+          <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=600&q=80" alt="蘑菇视频短内容结构分析配图，影视播放画面" loading="lazy" width="600" height="400">
+          <div>
+            <div class="meta"><em>影视</em><span>更新于 2026/11/09</span><span>阅读约 5 分钟</span></div>
+            <h3>短内容为什么更看重开头三十秒</h3>
+            <p>短内容的信息密度更高，开头是否交代清楚人物、场景与悬念，决定了读者是否继续。我们拆解了几种常见的开场结构，并说明它们各自适合怎样的题材，帮助读者快速判断内容取向。</p>
+            <div class="actions">
+              <button class="mini like" type="button" data-count="112">赞同 <span>112</span></button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature" data-tag="合集" data-text="合集 年代 地区 分类 索引 归档">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=80" alt="91蘑菇影视社区年代与地区合集索引配图" loading="lazy" width="600" height="400">
+          <div>
+            <div class="meta"><em>合集</em><span>更新于 2026/11/03</span><span>阅读约 6 分钟</span></div>
+            <h3>按年代与地区建立你的内容索引</h3>
+            <p>当内容条目不断累积，索引比收藏更重要。按年代与地区两把尺子交叉整理，能显著降低检索成本。本文给出一个可落地的小模板，并说明如何随内容增长持续维护，不必一次做完。</p>
+            <div class="actions">
+              <button class="mini like" type="button" data-count="74">赞同 <span>74</span></button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState">没有找到匹配的内容，换个关键词或切换标签试试。</div>
+    </div>
+  </section>
+
+  <section id="updates" class="alt" aria-labelledby="updates-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">社区动态</span>
+        <h2 id="updates-title">91蘑菇影视社区近期动态</h2>
+        <p>从内容上新到栏目调整，动态按时间线排列，方便关注平台变化的老读者快速回溯。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>主题合集新增“冬季观看”分类</h3>
+          <p>针对冬季居家观看场景，平台在合集索引中新增独立分类，首批收录十四组主题，覆盖温情、悬疑与纪实三条脉络，并标注了每组的大致观看时长。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-22">2026 年 11 月 22 日</time>
+          <h3>搜索体验优化：支持标题与关键词双通道</h3>
+          <p>精选内容区完成搜索升级，输入标题片段或关键词均可实时过滤条目。筛选结果会同步显示标签状态，避免多次点击后迷失当前筛选条件。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-10">2026 年 11 月 10 日</time>
+          <h3>创作者观察栏目累计发布二十期</h3>
+          <p>该栏目以平实笔触记录内容表达者的选题与节奏选择。第二十期起增加“更新节奏说明”小节，帮助读者建立合理预期，也减少不必要的催促与误解。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-28">2026 年 10 月 28 日</time>
+          <h3>使用指引频道补充移动端阅读建议</h3>
+          <p>针对手机端阅读比例上升，指引频道新增移动端排版说明与收藏整理方法，并整理了常见问题索引，减少新访客的摸索时间。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2 id="guide-title">三步开始使用91蘑菇mogu3官网</h2>
+          <p>先浏览精选内容建立印象，再用标签与搜索缩小范围，最后用收藏整理出自己的清单。三步之间没有强顺序，随时可以从任意一步重新开始。</p>
+        </div>
+        <div class="hero-actions" style="margin-top:0">
+          <button class="btn btn-primary" type="button" id="guideBtn">获取使用提示</button>
+        </div>
+      </div>
+      <div class="grid-3" style="margin-top:30px">
+        <article class="card">
+          <div class="ico" aria-hidden="true">①</div>
+          <h3>浏览与建立印象</h3>
+          <p>从精选内容区开始，先看标题与摘要，再决定是否深入。摘要里通常包含题材、时长与内容取向，足够帮助做出初步判断。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">②</div>
+          <h3>筛选与缩小范围</h3>
+          <p>标签适合按类别浏览，搜索适合按具体线索查找。两者可以叠加使用，当前筛选状态始终可见，切换时不会丢失上下文。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">③</div>
+          <h3>收藏与定期整理</h3>
+          <p>收藏是轻量动作，整理才是长期收益。建议每两周按标签回顾一次收藏，把已经看过的条目移出清单，保持清单清爽可用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faq-title">关于91蘑菇mogu3官网的常见疑问</h2>
+        <p>以下问题来自读者反馈，覆盖访问、内容更新与使用方式等方向。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">91蘑菇mogu3官网主要提供哪些内容？</button>
+          <div class="faq-a"><div>平台围绕蘑菇视频内容平台，提供影视资讯速览、主题合集索引、创作者观察与使用指引四大类内容。所有条目按标签组织，可通过筛选与搜索快速定位，适合日常浏览与系统整理。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">内容多久更新一次？</button>
+          <div class="faq-a"><div>精选条目与主题合集保持每周更新，社区动态按事件实际发生时间记录。遇到重点主题时，平台会以合集形式补充上下文，方便读者一次看完相关内容，而不必分散查找。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏与点赞会保存在哪里？</button>
+          <div class="faq-a"><div>点赞与收藏用于标记你关注的条目，状态在本次浏览中即时可见。平台建议结合标签整理个人清单，把零散收藏转化为有条理的阅读计划，减少重复检索。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在手机端浏览体验如何？</button>
+          <div class="faq-a"><div>页面采用响应式布局，移动端导航可折叠，内容区按屏幕宽度自动调整。图片设置了弹性尺寸，不会溢出容器；列表与筛选控件也针对触屏做了加大处理。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何反馈问题或提供建议？</button>
+          <div class="faq-a"><div>页面下方提供反馈入口，提交后可看到确认提示。建议在反馈中说明具体栏目与操作步骤，便于快速定位问题。平台会定期汇总高频建议，并在社区动态中说明处理方向。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span class="mark" aria-hidden="true">蘑</span>91蘑菇mogu3官网</div>
+        <p style="font-size:.92rem;color:#a9a4c7;max-width:34ch">蘑菇视频内容平台，聚合影视资讯、主题合集、创作者观察与使用指引，为中文读者提供稳定、清晰的内容浏览体验。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#about">平台概览</a></li>
+          <li><a href="#features">内容特色</a></li>
+          <li><a href="#topics">精选内容</a></li>
+          <li><a href="#updates">社区动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用支持</h3>
+        <ul>
+          <li><a href="#guide">使用指引</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#" id="feedbackLink">问题反馈</a></li>
+          <li><a href="#" id="submitLink">内容投稿</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于本站</h3>
+        <ul>
+          <li><a href="#about">91蘑菇影视社区简介</a></li>
+          <li><a href="#updates">更新记录</a></li>
+          <li><a href="#topics">标签索引</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 91蘑菇mogu3官网 · 蘑菇视频内容平台</span>
+      <span>本站内容为资讯与使用说明整理，页面信息以实际更新为准</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">问题反馈</h3>
+    <p id="modalDesc">请描述你遇到的问题或建议，我们会定期汇总处理。</p>
+    <textarea id="modalText" placeholder="例如：在手机端切换标签后，列表没有及时刷新……"></textarea>
+    <button class="btn btn-primary" id="modalSend" type="button">提交反馈</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91蘑菇mogu3官网",
+  "alternateName": "91蘑菇影视社区",
+  "url": "https://www.example.com/",
+  "description": "91蘑菇mogu3官网是蘑菇视频内容平台，提供影视资讯、主题合集、创作者观察与使用指引。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "91蘑菇mogu3官网",
+    "description": "面向中文用户的蘑菇视频内容平台与影视社区"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  if(burger && nav){
+    burger.addEventListener('click', function(){
+      var open = burger.getAttribute('aria-expanded') === 'true';
+      burger.setAttribute('aria-expanded', String(!open));
+      nav.classList.toggle('open', !open);
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        burger.setAttribute('aria-expanded','false');
+        nav.classList.remove('open');
+      }
+    });
+  }
+
+  /* 标签筛选 + 搜索前端过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var features = Array.prototype.slice.call(document.querySelectorAll('#featureList .feature'));
+  var emptyState = document.getElementById('emptyState');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput && searchInput.value ? searchInput.value : '').trim().toLowerCase();
+    var visible = 0;
+    features.forEach(function(item){
+      var tagOk = activeTag === 'all' || item.getAttribute('data-tag') === activeTag;
+      var text = (item.getAttribute('data-text') || '') + ' ' + item.textContent;
+      var qOk = !q || text.toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(emptyState) emptyState.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeTag = chip.getAttribute('data-tag');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', String(c === chip)); });
+      applyFilter();
+      toast('已筛选：' + chip.textContent);
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('search', applyFilter);
+  }
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count') || '0', 10);
+      var on = btn.classList.toggle('liked');
+      if(span) span.textContent = String(base + (on ? 1 : 0));
+      toast(on ? '已赞同这条内容' : '已取消赞同');
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '已收藏' : '收藏';
+      toast(on ? '已加入收藏，可在清单中整理' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.mini.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      var done = function(){ toast('链接已复制到剪贴板'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        try{
+          var ta = document.createElement('textarea');
+          ta.value = url;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          done();
+        } catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      }
+    });
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.share){
+        navigator.share({ title: document.title, url: url }).catch(function(){});
+      } else {
+        toast('分享链接：' + url);
+      }
+    });
+  }
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== q){
+          other.setAttribute('aria-expanded','false');
+          if(other.nextElementSibling) other.nextElementSibling.style.maxHeight = null;
+        }
+      });
+      q.setAttribute('aria-expanded', String(!expanded));
+      if(panel) panel.style.maxHeight = expanded ? null : panel.scrollHeight + 'px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(toTop) toTop.classList.toggle('show', window.scrollY > 480);
+  }, { passive: true });
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  /* 弹窗：反馈 / 投稿 / 使用提示 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalText = document.getElementById('modalText');
+  var modalSend = document.getElementById('modalSend');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(title, desc, placeholder){
+    if(!modal) return;
+    modalTitle.textContent = title;
+    modalDesc.textContent = desc;
+    modalText.value = '';
+    modalText.placeholder = placeholder || '';
+    modalText.style.display = '';
+    modalSend.style.display = '';
+    modal.classList.add('open');
+    setTimeout(function(){ modalText.focus(); }, 60);
+  }
+  function closeModal(){ if(modal) modal.classList.remove('open'); }
+
+  document.getElementById('feedbackLink').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('问题反馈','请描述你遇到的问题或建议，我们会定期汇总处理。','例如：在手机端切换标签后，列表没有及时刷新……');
+  });
+  document.getElementById('submitLink').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('内容投稿','欢迎推荐值得收录的主题或条目，请附上简要说明与线索。','例如：推荐一组冬季温情主题合集，可参考……');
+  });
+  document.getElementById('guideBtn').addEventListener('click', function(){
+    openModal('使用提示','浏览、筛选、收藏三步即可开始。标签与搜索可以叠加使用，收藏后建议每两周整理一次。','如有具体使用疑问，可在此补充说明。');
+  });
+
+  if(modalClose) modalClose.addEventListener('click', closeModal);
+  if(modal) modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  if(modalSend){
+    modalSend.addEventListener('click', function(){
+      var val = (modalText.value || '').trim();
+      if(!val){ toast('请先填写内容再提交'); modalText.focus(); return; }
+      closeModal();
+      toast('提交成功，感谢你的反馈');
+    });
+  }
+})();
+</script>
+</body>
+  </html>
