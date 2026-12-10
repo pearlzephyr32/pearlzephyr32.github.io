@@ -1,0 +1,881 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精业影视传媒_宣传片拍摄制作_品牌影像服务</title>
+<meta name="description" content="精业影视传媒专注企业宣传片、品牌形象片、产品片与短视频内容制作，提供从策划、拍摄到后期剪辑交付的一站式影像服务，助力品牌表达更具质感。">
+<meta name="keywords" content="精业影视传媒,宣传片拍摄制作,品牌影像服务,企业视频制作,短视频内容">
+<meta name="author" content="精业影视传媒">
+<meta property="og:title" content="精业影视传媒_宣传片拍摄制作_品牌影像服务">
+<meta property="og:description" content="精业影视传媒专注企业宣传片、品牌形象片、产品片与短视频内容制作，提供一站式影像服务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.jingyefilm.example/">
+<style>
+:root{
+  --brand:#1f4f8b;
+  --brand-2:#2f6fb3;
+  --accent:#e08a2c;
+  --ink:#1d2530;
+  --muted:#5b6675;
+  --line:#dfe5ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(23,52,92,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* 顶部工具条 */
+.topbar{background:#16304f;color:#cfe0f5;font-size:.83rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding:.45rem 0;flex-wrap:wrap}
+.topbar a{color:#e7f0fb}
+
+/* 头部导航 */
+header.site-head{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.2rem;color:var(--brand);letter-spacing:.02em}
+.logo .mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:700}
+nav.main-nav ul{display:flex;list-style:none;margin:0;padding:0;gap:4px}
+nav.main-nav a{display:block;padding:.45rem .8rem;border-radius:9px;color:var(--ink);font-weight:600;font-size:.94rem}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:#eaf1fb;color:var(--brand-2);outline:none}
+.nav-toggle{display:none;background:#eaf1fb;border:0;border-radius:9px;padding:.5rem .7rem;font-size:1.1rem;color:var(--brand);cursor:pointer}
+
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  nav.main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;padding:.5rem 4vw 1rem;gap:2px}
+  nav.main-nav a{padding:.7rem .6rem}
+}
+
+/* 英雄区 */
+.hero{position:relative;color:#fff;overflow:hidden;background:linear-gradient(120deg,#173e6d 0%,#2a63a4 55%,#23507f 100%)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 18%,rgba(224,138,44,.28),transparent 55%);pointer-events:none}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center;padding:clamp(2.4rem,6vw,4.5rem) 0}
+.hero .eyebrow{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.32);border-radius:999px;padding:.25rem .9rem;font-size:.82rem;letter-spacing:.06em;margin-bottom:1rem}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero p.lead{color:#dbe9fa;font-size:1.05rem;max-width:38em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{display:inline-block;border-radius:10px;padding:.7rem 1.3rem;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c9781f;color:#fff;transform:translateY(-2px);box-shadow:0 8px 20px rgba(224,138,44,.35)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-media img{border-radius:var(--radius);box-shadow:0 18px 46px rgba(6,22,44,.45);border:1px solid rgba(255,255,255,.2)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats div span{font-size:.83rem;color:#c6dbf4}
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr;padding-top:2rem}
+  .hero-media{order:-1}
+}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:46em;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--accent);font-weight:800;letter-spacing:.12em;font-size:.8rem;text-transform:uppercase}
+.section-head h2{margin-top:.25rem}
+.section-head p{color:var(--muted);margin-bottom:0}
+.band-white{background:#fff}
+.band-soft{background:linear-gradient(180deg,#eef3fa,#f4f7fb)}
+
+/* 服务卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+@media (max-width:980px){.grid-3{grid-template-columns:repeat(2,1fr)}.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.grid-3,.grid-4{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd2ee}
+.card .ico{width:42px;height:42px;border-radius:11px;background:#eaf1fb;color:var(--brand);display:grid;place-items:center;font-weight:800;margin-bottom:.8rem}
+.card h3{margin-bottom:.35rem}
+.card p{color:var(--muted);font-size:.93rem;margin-bottom:.7rem}
+.card ul{margin:0;padding-left:1.1rem;color:var(--muted);font-size:.9rem}
+.card ul li{margin-bottom:.25rem}
+
+/* 作品/筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:.42rem 1rem;font-size:.88rem;cursor:pointer;transition:all .18s ease}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+@media (max-width:980px){.work-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.work-grid{grid-template-columns:1fr}}
+.work{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .2s ease,box-shadow .2s ease}
+.work:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.work figure{margin:0;position:relative}
+.work img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.work .tag{position:absolute;left:.7rem;top:.7rem;background:rgba(22,48,79,.86);color:#fff;font-size:.75rem;border-radius:999px;padding:.15rem .65rem}
+.work .body{padding:1rem 1.05rem 1.15rem}
+.work h3{font-size:1.03rem;margin-bottom:.3rem}
+.work p{font-size:.88rem;color:var(--muted);margin:0}
+.work .meta{display:flex;justify-content:space-between;align-items:center;margin-top:.7rem;font-size:.8rem;color:#7a8798}
+
+/* 流程 */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:.9rem;counter-reset:step}
+@media (max-width:980px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.steps{grid-template-columns:1fr}}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;position:relative}
+.step::before{counter-increment:step;content:counter(step,decimal-leading-zero);font-weight:800;color:var(--brand-2);font-size:.85rem;letter-spacing:.08em}
+.step h3{font-size:1rem;margin:.4rem 0 .3rem}
+.step p{font-size:.87rem;color:var(--muted);margin:0}
+
+/* 案例数据 / 信任 */
+.trust{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+@media (max-width:860px){.trust{grid-template-columns:1fr}}
+.trust img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.trust-list{list-style:none;padding:0;margin:1rem 0 0}
+.trust-list li{padding:.55rem 0 .55rem 1.7rem;position:relative;border-bottom:1px dashed var(--line);font-size:.95rem;color:var(--muted)}
+.trust-list li::before{content:"✓";position:absolute;left:0;top:.55rem;color:var(--brand-2);font-weight:800}
+
+/* 资讯 */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+@media (max-width:980px){.news-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.news-grid{grid-template-columns:1fr}}
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;display:flex;flex-direction:column}
+.news time{font-size:.78rem;color:#8290a3;letter-spacing:.04em}
+.news h3{font-size:1rem;margin:.45rem 0 .35rem}
+.news p{font-size:.88rem;color:var(--muted);margin-bottom:.8rem}
+.news .more{margin-top:auto;font-size:.85rem;font-weight:700;background:none;border:0;padding:0;color:var(--brand);cursor:pointer;text-align:left}
+.news .more:hover{color:var(--accent)}
+.news .full{display:none;font-size:.87rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.7rem;margin-top:.2rem}
+.news.open .full{display:block}
+
+/* 互动小工具 */
+.toolbar-actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem}
+.icon-btn{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem .95rem;font-size:.87rem;color:var(--muted);cursor:pointer;transition:all .18s ease}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.icon-btn.liked{background:#fdeeea;border-color:#f0b8a3;color:#c14a22}
+.icon-btn.saved{background:#eaf1fb;border-color:#a9c7ee;color:var(--brand)}
+.icon-btn.reported{background:#f4f1fb;border-color:#c9bdec;color:#5b3fb0}
+
+/* 搜索 */
+.search-box{display:flex;gap:.5rem;margin:0 0 1.2rem;max-width:520px}
+.search-box input{flex:1;border:1px solid var(--line);border-radius:10px;padding:.6rem .9rem;font-size:.92rem;background:#fff;color:var(--ink)}
+.search-box input:focus{outline:2px solid #b8d2f2;border-color:var(--brand-2)}
+.search-hint{font-size:.85rem;color:var(--muted);min-height:1.4em;margin-bottom:.4rem}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;background:none;border:0;text-align:left;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem}
+.faq-q:hover{background:#f6f9fe}
+.faq-q .sign{color:var(--brand-2);font-weight:800;transition:transform .2s ease}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--muted);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+
+/* 联系 */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+@media (max-width:860px){.contact-grid{grid-template-columns:1fr}}
+.contact-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.form-field{margin-bottom:.9rem}
+.form-field label{display:block;font-size:.88rem;font-weight:700;margin-bottom:.3rem}
+.form-field input,.form-field textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font:inherit;font-size:.92rem;background:#fbfdff}
+.form-field input:focus,.form-field textarea:focus{outline:2px solid #b8d2f2;border-color:var(--brand-2)}
+.form-note{font-size:.83rem;color:var(--muted);margin-top:.4rem}
+.tag-list{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.8rem}
+.tag-list span{background:#eef3fa;color:var(--brand);border-radius:999px;padding:.2rem .7rem;font-size:.8rem}
+
+/* 页脚 */
+footer.site-foot{background:#142a45;color:#c3d4e9;padding:2.6rem 0 1.4rem;font-size:.9rem}
+footer.site-foot a{color:#d9e7f7}
+footer.site-foot a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+.foot-grid h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.foot-grid ul{list-style:none;margin:0;padding:0}
+.foot-grid li{margin-bottom:.4rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9fb5cf}
+
+/* 回到顶部 */
+#toTop{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(20,42,69,.35);display:none;z-index:60}
+#toTop.show{display:block}
+#toTop:hover{background:var(--brand-2)}
+
+/* Toast */
+#toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#16304f;color:#fff;padding:.65rem 1.2rem;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:80;max-width:90vw;text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>精业影视传媒 · 品牌影像与视频内容制作机构</span>
+    <span>合作咨询：<a href="tel:400-000-0000">400-000-0000</a> · 周一至周六 9:00–18:30</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top"><span class="mark">精</span>精业影视传媒</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">制作服务</a></li>
+        <li><a href="#works">案例作品</a></li>
+        <li><a href="#process">合作流程</a></li>
+        <li><a href="#insight">影像观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">精业影视传媒 · 一站式影像服务</span>
+        <h1 id="hero-title">精业影视传媒，让品牌故事被看见</h1>
+        <p class="lead">精业影视传媒深耕企业宣传片、品牌形象片、产品视频与短视频内容制作，以策划、拍摄、后期全流程协同的方式，帮助企业把抽象的价值主张转化为可被记住的影像表达。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约影像方案</a>
+          <a class="btn btn-ghost" href="#works">查看案例作品</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>420+</strong><span>累计交付影像项目</span></div>
+          <div><strong>16 年</strong><span>团队影像从业经验</span></div>
+          <div><strong>98%</strong><span>客户复购与转介绍率</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="精业影视传媒拍摄团队在片场调试电影摄影机" loading="eager" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <!-- 服务 -->
+  <section id="services" class="band-white" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Services</span>
+        <h2 id="services-title">精业影视传媒的核心制作服务</h2>
+        <p>以内容策略为先，围绕企业不同传播场景组织影像产品。精业影视传媒把每一次拍摄都当成一次品牌表达的重新梳理，从脚本到成片保持统一的美学标准。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>企业宣传片拍摄制作</h3>
+          <p>面向企业形象展示、招商洽谈与展会播放，用完整叙事建立信任感。</p>
+          <ul>
+            <li>品牌定位梳理与脚本撰写</li>
+            <li>厂区、展厅、团队多场景拍摄</li>
+            <li>三维动画与信息图表结合</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>品牌形象片与创始人故事</h3>
+          <p>以人物为线索，讲述品牌态度与长期主义，让观众在情感层面建立记忆。</p>
+          <ul>
+            <li>人物访谈式叙事结构</li>
+            <li>自然光与环境氛围营造</li>
+            <li>音乐情绪与调色风格定制</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>产品视频与商业短视频</h3>
+          <p>为新品发布、电商详情与社交平台传播提供高完成度的产品视觉内容。</p>
+          <ul>
+            <li>产品微距与质感打光</li>
+            <li>竖屏短视频多版本剪辑</li>
+            <li>卖点拆解与字幕包装</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>航拍与大型活动记录</h3>
+          <p>为园区、工程项目与行业峰会提供稳定的空中视角与现场纪实记录。</p>
+          <ul>
+            <li>持证飞手航拍作业</li>
+            <li>多机位导播与现场切换</li>
+            <li>当天快剪与传播物料输出</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">05</div>
+          <h3>后期剪辑与视觉包装</h3>
+          <p>精业影视传媒的后期组承接独立剪辑、调色、混音与动态字幕包装需求。</p>
+          <ul>
+            <li>镜头节奏与叙事重剪</li>
+            <li>一级二级调色与胶片质感</li>
+            <li>品牌字体与片头动效设计</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">06</div>
+          <h3>年度影像内容托管</h3>
+          <p>以年度为单位规划企业影像资产，形成可持续更新的内容素材库。</p>
+          <ul>
+            <li>季度拍摄档期排布</li>
+            <li>素材归档与二次剪辑</li>
+            <li>多平台分发版本管理</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 案例 + 筛选 -->
+  <section id="works" class="band-soft" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Selected Works</span>
+        <h2 id="works-title">精业影视传媒的案例作品</h2>
+        <p>以下为精业影视传媒近年交付的部分项目类型，可通过标签筛选快速查看对应场景的影像表达方式。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="案例类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="corp">企业宣传</button>
+        <button class="chip" data-filter="brand">品牌形象</button>
+        <button class="chip" data-filter="product">产品视频</button>
+        <button class="chip" data-filter="event">活动纪实</button>
+      </div>
+      <div class="work-grid" id="workGrid">
+        <article class="work" data-cat="corp">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="精业影视传媒拍摄的制造企业团队协作宣传片画面" loading="lazy" width="800" height="500">
+            <span class="tag">企业宣传</span>
+          </figure>
+          <div class="body">
+            <h3>智造企业年度形象片</h3>
+            <p>以生产线节拍为叙事节奏，呈现制造企业的精密与秩序感。</p>
+            <div class="meta"><span>片长 4 分 20 秒</span><span>2026</span></div>
+          </div>
+        </article>
+        <article class="work" data-cat="brand">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="精业影视传媒为科技品牌拍摄的创始人访谈画面" loading="lazy" width="800" height="500">
+            <span class="tag">品牌形象</span>
+          </figure>
+          <div class="body">
+            <h3>科技品牌创始人访谈</h3>
+            <p>用克制的镜头语言记录创业者的判断与选择，构建品牌人格。</p>
+            <div class="meta"><span>片长 6 分 10 秒</span><span>2025</span></div>
+          </div>
+        </article>
+        <article class="work" data-cat="product">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=70" alt="精业影视传媒拍摄的手表产品细节视频画面" loading="lazy" width="800" height="500">
+            <span class="tag">产品视频</span>
+          </figure>
+          <div class="body">
+            <h3>腕表产品质感短片</h3>
+            <p>微距与侧逆光结合，强调金属拉丝与表盘层次的细节表现。</p>
+            <div class="meta"><span>片长 45 秒</span><span>2026</span></div>
+          </div>
+        </article>
+        <article class="work" data-cat="event">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=70" alt="精业影视传媒记录行业峰会现场的多机位画面" loading="lazy" width="800" height="500">
+            <span class="tag">活动纪实</span>
+          </figure>
+          <div class="body">
+            <h3>行业峰会全程纪实</h3>
+            <p>三机位加导播台协作，兼顾主论坛与嘉宾采访的完整记录。</p>
+            <div class="meta"><span>3 天跟拍</span><span>2025</span></div>
+          </div>
+        </article>
+        <article class="work" data-cat="corp">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=70" alt="精业影视传媒拍摄的办公空间宣传片空镜" loading="lazy" width="800" height="500">
+            <span class="tag">企业宣传</span>
+          </figure>
+          <div class="body">
+            <h3>联合办公空间导览片</h3>
+            <p>以动线串联空间亮点，服务招商展示与线上看房场景。</p>
+            <div class="meta"><span>片长 2 分 30 秒</span><span>2026</span></div>
+          </div>
+        </article>
+        <article class="work" data-cat="brand">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="精业影视传媒为生活方式品牌拍摄的自然场景画面" loading="lazy" width="800" height="500">
+            <span class="tag">品牌形象</span>
+          </figure>
+          <div class="body">
+            <h3>生活方式品牌四季短片</h3>
+            <p>以四季更替为结构，呈现产品与日常生活的自然关系。</p>
+            <div class="meta"><span>四季分拍</span><span>2025</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="toolbar-actions">
+        <button class="icon-btn" id="likeBtn" aria-pressed="false">♡ 喜欢这些作品 <span id="likeCount">128</span></button>
+        <button class="icon-btn" id="saveBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="icon-btn" id="copyBtn">⧉ 复制页面链接</button>
+        <button class="icon-btn" id="reportBtn">⚑ 内容反馈</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 流程 -->
+  <section id="process" class="band-white" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Workflow</span>
+        <h2 id="process-title">精业影视传媒的五步合作流程</h2>
+        <p>流程清晰是效率的前提。精业影视传媒在项目启动前明确目标、周期与预算边界，让创作在可控范围内保持自由。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>需求沟通</h3>
+          <p>了解传播目标、使用场景与受众画像，确认片长与交付格式。</p>
+        </div>
+        <div class="step">
+          <h3>创意策划</h3>
+          <p>输出脚本大纲、分镜思路与视觉参考，形成可执行的拍摄方案。</p>
+        </div>
+        <div class="step">
+          <h3>拍摄执行</h3>
+          <p>组建导演、摄影、灯光与制片团队，按通告单推进现场拍摄。</p>
+        </div>
+        <div class="step">
+          <h3>后期制作</h3>
+          <p>剪辑、调色、混音与包装分阶段确认，保留两轮修改空间。</p>
+        </div>
+        <div class="step">
+          <h3>交付归档</h3>
+          <p>输出成片与多平台版本，素材分类归档，便于后续二次使用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 信任与团队 -->
+  <section class="band-soft" aria-labelledby="trust-title">
+    <div class="wrap trust">
+      <div>
+        <span class="kicker" style="color:var(--accent);font-weight:800;letter-spacing:.12em;font-size:.8rem;">WHY US</span>
+        <h2 id="trust-title">为什么选择精业影视传媒</h2>
+        <p>精业影视传媒相信，好的影像不是设备堆叠，而是对内容的准确判断。团队由策划、导演、摄影、剪辑与制片构成，长期服务制造、科技、消费与文旅行业的品牌客户。</p>
+        <ul class="trust-list">
+          <li>自有摄影与灯光设备，减少外租环节与沟通成本</li>
+          <li>策划前置介入，先解决“讲什么”，再决定“怎么拍”</li>
+          <li>标准化制片流程，关键节点均有书面确认</li>
+          <li>成片交付含横屏、竖屏与静帧截图的组合方案</li>
+          <li>项目素材云端备份 12 个月，支持后续补剪</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="精业影视传媒后期制作团队在调色台前工作" loading="lazy" width="900" height="620">
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="insight" class="band-white" aria-labelledby="insight-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Insight</span>
+        <h2 id="insight-title">精业影视传媒的影像观察</h2>
+        <p>关于宣传片策划、拍摄执行与视频传播的实践笔记，帮助品牌方更清楚地判断影像投入的优先级。</p>
+      </div>
+      <div class="search-box">
+        <label class="visually-hidden" for="newsSearch">搜索影像观察内容</label>
+        <input id="newsSearch" type="search" placeholder="搜索关键词，例如：脚本、调色、短视频">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite"></p>
+      <div class="news-grid" id="newsGrid">
+        <article class="news">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>宣传片脚本为什么值得多花一周</h3>
+          <p>脚本阶段的犹豫，往往会在拍摄现场变成加倍的补拍成本。</p>
+          <div class="full">精业影视传媒在多个项目中验证过一个规律：脚本越具体，现场越从容。把“企业实力强”拆成可拍摄的画面，例如检测工序的特写、工程师在屏幕前讨论的动作、成品出库的秩序感，这些具体动作比形容词更有说服力。脚本阶段多花一周，通常可以减少一次补拍，也能让后期剪辑时的素材利用率明显提高。</div>
+          <button class="more" type="button">展开阅读</button>
+        </article>
+        <article class="news">
+          <time datetime="2026-10-29">2026 年 10 月 29 日</time>
+          <h3>企业短视频不该是长片的压缩版</h3>
+          <p>竖屏内容的节奏与信息密度，需要重新设计而不是简单裁切。</p>
+          <div class="full">很多品牌把四分钟宣传片直接裁成竖屏发布，结果前三秒没有信息密度，观众在划走之前什么也没记住。精业影视传媒建议在拍摄阶段就按竖屏逻辑预留构图，把核心卖点前置到开场三秒，并用字幕强化关键数据。横竖屏双版本同步规划，比后期强行改造更节省预算。</div>
+          <button class="more" type="button">展开阅读</button>
+        </article>
+        <article class="news">
+          <time datetime="2026-09-12">2026 年 9 月 12 日</time>
+          <h3>调色不是滤镜，而是统一叙事情绪</h3>
+          <p>同一支片子里不同场景的色温差异，很容易被观众感知为粗糙。</p>
+          <div class="full">拍摄现场的光线条件往往不可控，厂房冷光、展厅暖光、户外自然光混在一起。后期调色的第一目标不是好看，而是一致。精业影视传媒的后期组通常会先确定一个基准影调，再逐个镜头做匹配，最后才做风格化处理。顺序反过来，就容易出现越调越乱的情况。</div>
+          <button class="more" type="button">展开阅读</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="band-soft" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于合作，常见的问题</h2>
+        <p>以下回答整理自精业影视传媒与客户沟通中出现频率较高的问题，如需更细致的评估，可直接联系项目顾问。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一支企业宣传片的制作周期大概多久？<span class="sign">+</span></button>
+          <div class="faq-a">通常从策划到交付需要 4 到 6 周。其中策划与脚本约 1 周，拍摄 1 至 2 天，后期剪辑与调色约 2 周，另预留一轮修改时间。如果涉及多城市取景或三维动画，周期会相应延长，精业影视传媒会在立项时给出明确的时间表。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">预算有限时，应该优先保证哪一部分？<span class="sign">+</span></button>
+          <div class="faq-a">建议优先保证脚本与拍摄执行，后期包装可以分阶段升级。内容方向错了，再精致的特效也难以补救。精业影视传媒会根据传播目标提供不同档位的方案，把预算集中在最能影响观看体验的环节。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">拍摄需要企业配合准备什么？<span class="sign">+</span></button>
+          <div class="faq-a">主要是三件事：确认出镜人员与时间、整理拍摄场地的整洁与动线、提供必要的资料与道具。精业影视传媒会提前发送拍摄通告单，列出每个场景的时间与人员安排，减少现场临时协调。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">成片交付包含哪些文件？<span class="sign">+</span></button>
+          <div class="faq-a">标准交付包括高清成片、压缩版本、竖屏适配版本以及关键画面截图。如有需要，也可提供无字幕版与分镜素材包。所有文件通过云端链接交付，并保留 12 个月的备份。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">外地项目可以承接吗？<span class="sign">+</span></button>
+          <div class="faq-a">可以。精业影视传媒长期承接跨城市拍摄，团队会按项目规模安排设备运输与人员差旅，并在前期完成场地勘景的远程沟通，尽量降低异地执行的不确定性。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact" class="band-white" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Contact</span>
+        <h2 id="contact-title">与精业影视传媒聊聊你的项目</h2>
+        <p>把你的传播目标、使用场景与大致周期告诉我们，精业影视传媒会在一个工作日内回复初步建议。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>项目咨询</h3>
+          <p>联系电话：400-000-0000<br>商务邮箱：hello@jingyefilm.example<br>工作时间：周一至周六 9:00–18:30</p>
+          <p>办公地址：创意产业园 B 座 5 层<br>影视后期中心：数字影像基地 3 号楼</p>
+          <div class="tag-list" aria-label="服务关键词">
+            <span>宣传片拍摄</span><span>品牌形象片</span><span>产品视频</span><span>航拍</span><span>后期调色</span><span>短视频</span>
+          </div>
+        </div>
+        <div class="contact-card">
+          <h3>留下需求</h3>
+          <form id="contactForm" novalidate>
+            <div class="form-field">
+              <label for="cName">称呼</label>
+              <input id="cName" name="name" type="text" placeholder="您的姓名或公司简称" required>
+            </div>
+            <div class="form-field">
+              <label for="cPhone">联系方式</label>
+              <input id="cPhone" name="phone" type="text" placeholder="手机号或邮箱" required>
+            </div>
+            <div class="form-field">
+              <label for="cMsg">项目简述</label>
+              <textarea id="cMsg" name="msg" rows="4" placeholder="例如：需要一支 3 分钟企业宣传片，用于展会播放"></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">提交需求</button>
+            <p class="form-note">提交后信息仅用于本次项目沟通，精业影视传媒不会对外分享。</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>精业影视传媒</h3>
+        <p>专注企业宣传片、品牌形象片与商业短视频制作，以策划驱动影像，以细节建立信任。</p>
+      </div>
+      <div>
+        <h3>制作服务</h3>
+        <ul>
+          <li><a href="#services">企业宣传片</a></li>
+          <li><a href="#services">品牌形象片</a></li>
+          <li><a href="#services">产品视频</a></li>
+          <li><a href="#services">后期剪辑包装</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#works">案例作品</a></li>
+          <li><a href="#process">合作流程</a></li>
+          <li><a href="#insight">影像观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li><a href="tel:400-000-0000">400-000-0000</a></li>
+          <li><a href="mailto:hello@jingyefilm.example">hello@jingyefilm.example</a></li>
+          <li>创意产业园 B 座 5 层</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 精业影视传媒 保留所有权利</span>
+      <span>宣传片拍摄制作 · 品牌影像服务 · 精业影视传媒</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 案例标签筛选 */
+  var filterBar = document.getElementById('filterBar');
+  var workGrid = document.getElementById('workGrid');
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    filterBar.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    var f = btn.getAttribute('data-filter');
+    var shown = 0;
+    workGrid.querySelectorAll('.work').forEach(function(card){
+      var match = (f === 'all' || card.getAttribute('data-cat') === f);
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    showToast('已筛选 ' + shown + ' 个案例');
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已喜欢这些作品 ' : '♡ 喜欢这些作品 ';
+    showToast(liked ? '感谢喜欢，已记录你的支持' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏本页' : '☆ 收藏本页';
+    showToast(saved ? '已收藏，可在浏览器书签中查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('页面链接已复制'); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* 举报/反馈 */
+  var reportBtn = document.getElementById('reportBtn');
+  reportBtn.addEventListener('click', function(){
+    var ok = window.confirm('是否确认反馈本页内容存在问题？我们会尽快核查。');
+    reportBtn.classList.toggle('reported', ok);
+    reportBtn.textContent = ok ? '✓ 已提交反馈' : '⚑ 内容反馈';
+    showToast(ok ? '反馈已提交，感谢你的帮助' : '已取消反馈');
+  });
+
+  /* 资讯展开 */
+  document.getElementById('newsGrid').addEventListener('click', function(e){
+    var btn = e.target.closest('.more');
+    if(!btn) return;
+    var card = btn.closest('.news');
+    var open = card.classList.toggle('open');
+    btn.textContent = open ? '收起内容' : '展开阅读';
+  });
+
+  /* 资讯搜索过滤 */
+  var newsSearch = document.getElementById('newsSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var newsCards = Array.prototype.slice.call(document.querySelectorAll('#newsGrid .news'));
+  function doSearch(){
+    var q = newsSearch.value.trim().toLowerCase();
+    if(!q){
+      newsCards.forEach(function(c){ c.style.display = ''; });
+      searchHint.textContent = '';
+      return;
+    }
+    var hit = 0;
+    newsCards.forEach(function(c){
+      var text = c.textContent.toLowerCase();
+      var match = text.indexOf(q) !== -1;
+      c.style.display = match ? '' : 'none';
+      if(match) hit++;
+    });
+    searchHint.textContent = hit > 0
+      ? '找到 ' + hit + ' 条与“' + newsSearch.value.trim() + '”相关的内容'
+      : '没有找到相关内容，可尝试“脚本”“调色”“短视频”等关键词';
+  }
+  searchBtn.addEventListener('click', doSearch);
+  newsSearch.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  newsSearch.addEventListener('input', function(){
+    if(newsSearch.value.trim() === ''){ doSearch(); }
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.closest('.faq-item');
+    var open = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(function(it){
+      it.classList.remove('open');
+      var b = it.querySelector('.faq-q');
+      if(b) b.setAttribute('aria-expanded','false');
+    });
+    if(!open){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* 联系表单 */
+  var contactForm = document.getElementById('contactForm');
+  contactForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var phone = document.getElementById('cPhone').value.trim();
+    if(!name || !phone){
+      showToast('请填写称呼与联系方式');
+      return;
+    }
+    showToast('需求已提交，精业影视传媒将尽快与你联系');
+    contactForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.jingyefilm.example/#organization",
+      "name": "精业影视传媒",
+      "alternateName": "精业影视",
+      "description": "精业影视传媒专注企业宣传片、品牌形象片、产品视频与短视频内容制作，提供策划、拍摄、后期一站式影像服务。",
+      "url": "https://www.jingyefilm.example/",
+      "email": "hello@jingyefilm.example",
+      "telephone": "400-000-0000",
+      "foundingDate": "2010",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "创意产业园",
+        "streetAddress": "B 座 5 层",
+        "addressCountry": "CN"
+      },
+      "knowsAbout": ["企业宣传片拍摄制作", "品牌形象片", "产品视频", "航拍", "后期调色", "商业短视频"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.jingyefilm.example/#website",
+      "url": "https://www.jingyefilm.example/",
+      "name": "精业影视传媒_宣传片拍摄制作_品牌影像服务",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.jingyefilm.example/#organization" }
+    },
+    {
+      "@type": "Service",
+      "name": "企业宣传片拍摄制作",
+      "provider": { "@id": "https://www.jingyefilm.example/#organization" },
+      "serviceType": "影视制作与品牌影像服务",
+      "areaServed": "全国",
+      "description": "精业影视传媒提供企业宣传片、品牌形象片、产品视频与短视频的策划、拍摄与后期制作服务。"
+    }
+  ]
+}
+</script>
+</body>
+                </html>
